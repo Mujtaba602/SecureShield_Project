@@ -1,0 +1,43 @@
+### Home
+GET http://127.0.0.1:8000/
+
+### Register normal user
+POST http://127.0.0.1:8000/register
+Content-Type: application/json
+
+{
+  "username": "student",
+  "password": "password123",
+  "role": "user"
+}
+
+### Register admin
+POST http://127.0.0.1:8000/register
+Content-Type: application/json
+
+{
+  "username": "admin",
+  "password": "admin123",
+  "role": "admin"
+}
+
+### Login user
+POST http://127.0.0.1:8000/login
+Content-Type: application/json
+
+{
+  "username": "student",
+  "password": "password123"
+}
+
+### Profile - replace token
+GET http://127.0.0.1:8000/profile
+Authorization: Bearer PASTE_TOKEN_HERE
+
+### Logout - replace token
+POST http://127.0.0.1:8000/logout
+Authorization: Bearer PASTE_TOKEN_HERE
+
+### Admin delete user - replace token
+DELETE http://127.0.0.1:8000/user/1
+Authorization: Bearer PASTE_ADMIN_TOKEN_HERE
